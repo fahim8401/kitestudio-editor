@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=KiteStudio
+Comment=Edit HyperFrames videos
+Exec=/usr/bin/kitestudio
+Icon=kitestudio
+Terminal=true
+Categories=AudioVideo;Video;AudioVideoEditing;
+StartupNotify=true
