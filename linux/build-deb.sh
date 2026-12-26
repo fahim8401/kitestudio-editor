@@ -20,7 +20,7 @@ Description: Desktop editor for HyperFrames video projects
 CONTROL
 cat > "$PKG/usr/bin/kitestudio" <<'LAUNCHER'
 #!/bin/sh
-exec /opt/kitestudio/linux/kitestudio "$@"
+exec /bin/sh /opt/kitestudio/linux/kitestudio "$@"
 LAUNCHER
 chmod 755 "$PKG/usr/bin/kitestudio" "$PKG/opt/kitestudio/linux/kitestudio"
 cp "$ROOT/linux/kitestudio.desktop" "$PKG/usr/share/applications/kitestudio.desktop"
