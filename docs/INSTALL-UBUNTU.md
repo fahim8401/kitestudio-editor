@@ -20,7 +20,7 @@ Download the `.deb` from the KiteStudio GitHub release page, then run:
 sudo apt install ./kitestudio_VERSION_amd64.deb
 ```
 
-Launch **KiteStudio** from the Applications menu, or run `kitestudio` in a terminal. The first launch installs the app's pinned JavaScript dependencies into its application directory, so the installation location must be writable during this first setup. For a system-wide read-only install, run `sudo npm ci --prefix /opt/kitestudio --no-audit --no-fund` once after installation.
+Launch **KiteStudio** from the Applications menu, or run `kitestudio` in a terminal. The Debian package includes the app's pinned JavaScript dependencies. Node.js and FFmpeg are used for rendering HyperFrames projects.
 
 ## Run from source
 
