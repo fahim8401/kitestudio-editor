@@ -42,3 +42,20 @@ jobs:
         with:
           name: pictures-${{ matrix.os }}
           path: pictures/
+
+  package-ubuntu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Build Debian package
+        run: |
+          sh linux/build-deb.sh out
+          dpkg-deb --info out/kitestudio_*.deb
+      - uses: actions/upload-artifact@v7
+        with:
+          name: kitestudio-ubuntu-deb
+          path: out/kitestudio_*.deb
