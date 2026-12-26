@@ -8,15 +8,16 @@
 Click the words and type. Drag a box. Cut, zoom, move the voice. Then render a new file.
 
 [![Download for Mac](https://img.shields.io/badge/Download_for_Mac-1E6BFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Abir-Molla/kitestudio-editor/releases/latest/download/KiteStudio.dmg)
+[![Download for Ubuntu](https://img.shields.io/badge/Download_for_Ubuntu-.deb-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/fahim8401/kitestudio-editor/releases/latest)
 [![Download for Windows (beta)](https://img.shields.io/badge/Download_for_Windows-beta-1E6BFF?style=for-the-badge&labelColor=1E6BFF&color=0B1B33)](https://github.com/Abir-Molla/kitestudio-editor/releases/latest/download/KiteStudio-Setup.exe)
 
 [![Latest version](https://img.shields.io/github/v/release/Abir-Molla/kitestudio-editor?label=version&color=1E6BFF)](https://github.com/Abir-Molla/kitestudio-editor/releases/latest)
 [![Tests](https://github.com/Abir-Molla/kitestudio-editor/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Abir-Molla/kitestudio-editor/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0B7345)](LICENSE)
 
-Free, for macOS 14 or newer (Apple silicon and Intel), and Windows 10 and 11 (beta)
+Free, for macOS 14 or newer (Apple silicon and Intel), Ubuntu 24.04 LTS (first Linux target), and Windows 10 and 11 (beta)
 
-[Install on a Mac](docs/INSTALL.md) · [Install on Windows](docs/INSTALL-WINDOWS.md) · [How to use it](docs/GUIDE.md) · [Report a problem](https://github.com/Abir-Molla/kitestudio-editor/issues)
+[Install on a Mac](docs/INSTALL.md) · [Install on Ubuntu](docs/INSTALL-UBUNTU.md) · [Install on Windows](docs/INSTALL-WINDOWS.md) · [How to use it](docs/GUIDE.md) · [Report a problem](https://github.com/Abir-Molla/kitestudio-editor/issues)
 
 <img src="docs/images/demo.gif" width="900" alt="A title is changed by typing, a label is dragged to a new place, an arrow is added, a phrase of the voice is moved, and the video plays">
 
@@ -142,7 +143,7 @@ It also cannot move a video or picture clip of the project in time, or make a ne
 
 <details><summary><b>Windows or Linux?</b></summary><br>
 
-Windows works, as a beta: it is tested on clean Windows computers with every version, but few people use it every day yet. [Tell us](https://github.com/Abir-Molla/kitestudio-editor/issues) what is wrong. On Linux you can run it from the source, see below. The tests pass there, but nobody uses it there every day yet.
+Windows works, as a beta: it is tested on clean Windows computers with every version, but few people use it every day yet. [Tell us](https://github.com/Abir-Molla/kitestudio-editor/issues) what is wrong. Ubuntu desktop support is being added on the `feature/ubuntu-desktop-support` branch. The first package targets Ubuntu 24.04 LTS; see the [Ubuntu install guide](docs/INSTALL-UBUNTU.md). Other Linux distributions are not yet supported.
 </details>
 
 ## Run it from the source
