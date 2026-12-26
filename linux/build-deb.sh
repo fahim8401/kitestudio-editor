@@ -6,8 +6,9 @@ ARCH=$(dpkg --print-architecture)
 OUT="${1:-$ROOT/out}"
 PKG="$OUT/pkg"
 rm -rf "$PKG"
+(cd "$ROOT" && npm ci --no-audit --no-fund)
 mkdir -p "$PKG/DEBIAN" "$PKG/opt/kitestudio" "$PKG/usr/bin" "$PKG/usr/share/applications" "$PKG/usr/share/icons/hicolor/scalable/apps"
-(cd "$ROOT" && tar --exclude=.git --exclude=node_modules --exclude=out -cf - .) | (cd "$PKG/opt/kitestudio" && tar -xf -)
+(cd "$ROOT" && tar --exclude=.git --exclude=out -cf - .) | (cd "$PKG/opt/kitestudio" && tar -xf -)
 cat > "$PKG/DEBIAN/control" <<CONTROL
 Package: kitestudio
 Version: $VERSION
